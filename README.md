@@ -14,12 +14,16 @@ Canal de WhatsApp: https://whatsapp.com/channel/0029VbDrYHB0G0Xc6oaAlO3c
 
 <img src="assets/badge-ofensiva.png" alt="Ciberseguridad Ofensiva" height="28"/> <img src="assets/badge-bugbounty.png" alt="Bug Bounty" height="28"/> <img src="assets/badge-panama.png" alt="Panamá" height="28"/>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00BFFF&center=true&vCenter=true&width=640&lines=Ciberseguridad+Ofensiva;Bug+Bounty;Red+Team+%2F+Blue+Team;Panam%C3%A1" alt="HACK-BLACKSITE"/>
+</p>
+
 ## 💳 Apoya el laboratorio — paga por ver
 
 [![PayPal](https://img.shields.io/badge/PayPal-Pagar-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/GlobaltrackExpress)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Apoyar-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/josecastillo)
 
-## 🛡️ Servicios
+## :shield: Servicios
 
 **HACK-BLACKSITE** protege empresas en Panamá y la región:
 
@@ -44,26 +48,22 @@ Canal de WhatsApp: https://whatsapp.com/channel/0029VbDrYHB0G0Xc6oaAlO3c
 
 ## 💻 Lenguajes y tecnologías
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=py,bash,linux,kali,js,html,css,git,github,docker,vscode&theme=dark&perline=11" alt="Lenguajes y tecnologías de HACK-BLACKSITE"/>
+</p>
 
-## 🏆 Logros y certificaciones
+## :trophy: Logros y certificaciones
 
 - **Cisco** (verificados en Credly): Introduction to Cybersecurity · Networking Basics · Networking Devices and Initial Configuration.
 - **OPSWAT:** ICIP y OCFA.
 - **Aprende.org:** Diplomado Técnico en Sistemas Informáticos · Diplomado Técnico en Integridad Web.
 - **CyberProfile:** perfil verificado — LinkedIn y YouTube verificados, certificaciones sincronizadas con Credly. Ver: [cyber-profile.com/u/josecastillo](https://cyber-profile.com/u/josecastillo)
 
-## 📊 Estadísticas
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=hack-blacksite&theme=tokyonight" alt="Trofeos de GitHub de HACK-BLACKSITE"/>
+</p>
+
+## :bar_chart: Estadísticas
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=hack-blacksite&show_icons=true&theme=tokyonight&locale=es" alt="Estadísticas de GitHub de HACK-BLACKSITE" height="165"/>
