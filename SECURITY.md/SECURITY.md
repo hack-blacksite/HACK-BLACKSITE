@@ -1,4 +1,4 @@
-# Política de seguridad — ATLAS-LAB
+# Política de seguridad — HACK-BLACKSITE
 
 ## Reportar una vulnerabilidad
 

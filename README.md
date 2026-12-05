@@ -10,7 +10,7 @@ Canal de WhatsApp: https://whatsapp.com/channel/0029VbDrYHB0G0Xc6oaAlO3c
 
 Especialista en **ciberseguridad ofensiva** y **bug bounty hunter** 🇵🇦 — Panamá
 
-Dueño y gerente de **GlobalTrackExpress** (desde 2024), empresa de logística en Panamá. En ciberseguridad trabajo solo en programas autorizados, siempre con autorización y alcance definido.
+En ciberseguridad trabajo solo en programas autorizados, siempre con autorización y alcance definido.
 
 <img src="assets/badge-ofensiva.png" alt="Ciberseguridad Ofensiva" height="28"/> <img src="assets/badge-bugbounty.png" alt="Bug Bounty" height="28"/> <img src="assets/badge-panama.png" alt="Panamá" height="28"/>
 
@@ -20,34 +20,19 @@ Mi GitHub contiene los proyectos y herramientas de mi trabajo en seguridad ofens
 
 Los proyectos se anuncian aquí cuando están terminados y probados.
 
-- **atlas-lab** — laboratorio privado de caza de bug bounty: método ATLAS, actas y evidencia.
-- **kali-lab** — entorno atacante (Kali) del laboratorio.
-- **qwen-atlas** — modelo propio de IA para el laboratorio, con [ciclo de entrenamiento en GitHub Actions](https://github.com/ATLAS-PTY/atlas-lab/actions/workflows/entrenamiento.yml).
-
 ## 🧪 Laboratorio
 
-Laboratorio privado de ciberseguridad ofensiva y defensiva: equipo rojo (caza de vulnerabilidades en programas autorizados) y equipo azul (defensa y monitoreo).
+Laboratorio privado de ciberseguridad: detección y control de inteligencia artificial, auditoría y protección para empresas.
 
 ## 🤖 IA
 
-- **Qwen-Atlas** — modelo propio para el laboratorio.
-- **USAP + PentAGI** — agentes autónomos de seguridad y threat hunting con IA.
-
-## 🛠️ Herramientas
-
-- **OSINT:** Sherlock, SpiderFoot, Mr.Holmes, OsintHunter, MISP.
-- **Red team:** RustScan, Amass, PentAGI, Hexstrike.
-- **Blue team / SOC:** Velociraptor, TheHive, Hayabusa, SentinelSOC.
-- **IA y automatización:** USAP, HaxBox, cybersec-toolkit.
-- **Kali:** nmap, sqlmap, nikto, hydra, nuclei, subfinder, ffuf.
+- **HARIS** — detección y control de inteligencia artificial para empresas.
 
 ## 🎯 Bug bounty
 
-Ruta ATLAS: Bugcrowd → HackerOne → YesWeHack → Intigriti.
+Trabajo en programas autorizados de bug bounty (Bugcrowd, HackerOne, YesWeHack, Intigriti), siempre con autorización y alcance definido.
 
-- **Bugcrowd** — trabajo activo. Skyscanner (primer programa que paga) y NASA VDP.
 - **HackerOne** — cuenta [josecastillo-pty](https://hackerone.com/josecastillo-pty).
-- **YesWeHack** — cuenta activada.
 
 ## 🎓 Cursos y certificaciones
 
@@ -68,25 +53,26 @@ Ruta ATLAS: Bugcrowd → HackerOne → YesWeHack → Intigriti.
 - 🎵 TikTok: [@josecastillo.pty](https://www.tiktok.com/@josecastillo.pty)
 - X: [@JoseCastillo_pty](https://x.com/JoseCastillo_pty)
 - ▶️ YouTube: [@JoseCastillo_pty](https://www.youtube.com/@JoseCastillo_pty)
-- 🐙 GitHub: [HACK-BLACKSITE](https://github.com/ATLAS-PTY)
+- 🐙 GitHub: [HACK-BLACKSITE](https://github.com/hack-blacksite)
 - 🎯 HackerOne: [josecastillo-pty](https://hackerone.com/josecastillo-pty)
 - ☕ Buy Me a Coffee: [buymeacoffee.com/josecastillo](https://buymeacoffee.com/josecastillo)
+- 💳 PayPal: [paypal.me/GlobaltrackExpress](https://paypal.me/GlobaltrackExpress)
 
 ## 🏆 Logros
 
 - **Cisco (verificado en Credly / CyberProfile):** Introduction to Cybersecurity, Networking Basics, Networking Devices and Initial Configuration.
 - **Aprende.org (verificado en CyberProfile):** Diplomado Técnico en Sistemas Informáticos y Diplomado Técnico en Integridad Web.
 - **CyberProfile:** perfil verificado — LinkedIn y YouTube verificados, y 5 certificaciones verificadas sincronizadas con Credly. Ver perfil: [cyber-profile.com/u/josecastillo](https://cyber-profile.com/u/josecastillo).
-- **Bug bounty:** cuenta HackerOne [josecastillo-pty](https://hackerone.com/josecastillo-pty); trabajo activo en Bugcrowd (Skyscanner y NASA VDP); cuenta activada en YesWeHack.
+- **Bug bounty:** cuenta HackerOne [josecastillo-pty](https://hackerone.com/josecastillo-pty); trabajo activo en programas autorizados de Bugcrowd; cuenta activada en YesWeHack.
 
 ## 💻 Lenguajes
 
-- **Python** — usado en mis repos (atlas-lab, equipo-agentes, Agentic-Bug-Hunter).
-- **Bash / Linux** — scripting y trabajo diario en Kali Linux (kali-lab, herramientas-instalacion).
+- **Python** — desarrollo de herramientas propias y automatización.
+- **Bash / Linux** — scripting y trabajo diario en Linux.
 - **Redes** — fundamentos y configuración de redes (certificaciones Cisco de Networking; Técnico en redes de datos, Aprende.org).
 
 ## 🐍 Contribuciones
 
-![Contribuciones de HACK-BLACKSITE](https://raw.githubusercontent.com/ATLAS-PTY/ATLAS-PTY/output/github-snake.svg)
+![Contribuciones de HACK-BLACKSITE](https://raw.githubusercontent.com/hack-blacksite/HACK-BLACKSITE/output/github-snake.svg)
 
-La serpiente se genera cada día con GitHub Actions ([.github/workflows/snake.yml](https://github.com/ATLAS-PTY/ATLAS-PTY/blob/main/.github/workflows/snake.yml), gratis, con Platane/snk).
+La serpiente se genera cada día con GitHub Actions ([.github/workflows/snake.yml](https://github.com/hack-blacksite/HACK-BLACKSITE/blob/main/.github/workflows/snake.yml), gratis, con Platane/snk).
