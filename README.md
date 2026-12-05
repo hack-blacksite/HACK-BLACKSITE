@@ -1,6 +1,6 @@
 <img src="banner-kali-linux-cyberprofile-4k-v4.png" alt="Kali Linux banner" width="100%"/>
 
-# Hola, soy ATLAS-LAB 👋
+# Hola, soy HACK BLACKSITE 👋
 
 Especialista en **ciberseguridad ofensiva** y **bug bounty hunter** 🇵🇦 — Panamá
 
@@ -58,11 +58,11 @@ Ruta ATLAS: Bugcrowd → HackerOne → YesWeHack → Intigriti.
 - 💼 LinkedIn: [linkedin.com/in/joseecastillo](https://www.linkedin.com/in/joseecastillo)
 - 📸 Instagram: [@josecastillo.pty](https://www.instagram.com/josecastillo.pty)
 - 🧵 Threads: [@josecastillo.pty](https://www.threads.com/@josecastillo.pty)
-- 👍 Facebook: [ATLAS-LAB](https://www.facebook.com/profile.php?id=61595531332609)
+- 👍 Facebook: [HACK BLACKSITE](https://www.facebook.com/profile.php?id=61595531332609)
 - 🎵 TikTok: [@josecastillo.pty](https://www.tiktok.com/@josecastillo.pty)
 - X: [@JoseCastillo_pty](https://x.com/JoseCastillo_pty)
 - ▶️ YouTube: [@JoseCastillo_pty](https://www.youtube.com/@JoseCastillo_pty)
-- 🐙 GitHub: [ATLAS-LAB](https://github.com/ATLAS-PTY)
+- 🐙 GitHub: [HACK BLACKSITE](https://github.com/ATLAS-PTY)
 - 🎯 HackerOne: [josecastillo-pty](https://hackerone.com/josecastillo-pty)
 - ☕ Buy Me a Coffee: [buymeacoffee.com/josecastillo](https://buymeacoffee.com/josecastillo)
 
@@ -81,6 +81,6 @@ Ruta ATLAS: Bugcrowd → HackerOne → YesWeHack → Intigriti.
 
 ## 🐍 Contribuciones
 
-![Contribuciones de ATLAS-LAB](https://raw.githubusercontent.com/ATLAS-PTY/ATLAS-PTY/output/github-snake.svg)
+![Contribuciones de HACK BLACKSITE](https://raw.githubusercontent.com/ATLAS-PTY/ATLAS-PTY/output/github-snake.svg)
 
 La serpiente se genera cada día con GitHub Actions ([.github/workflows/snake.yml](https://github.com/ATLAS-PTY/ATLAS-PTY/blob/main/.github/workflows/snake.yml), gratis, con Platane/snk).
