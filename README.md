@@ -124,3 +124,12 @@ Contacto directo / WhatsApp: **+507 6418-6618**
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=90&section=footer" alt="" width="100%"/>
+
+---
+
+## 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**FleetWatch RT**](https://github.com/hack-blacksite/fleetwatch-rt) | Watchdog de telemetría de flotas en tiempo real para QNX 8.0: paso de mensajes nativo, plazos por pulsos y gestor de recursos `/dev/fleetwatch`. QNX Global Hackathon 2026. | C · QNX Neutrino · POSIX |
+| [**Long Tail**](https://github.com/hack-blacksite/long-tail) | Agente de IA para escaneo de tokens long-tail en modo paper (ecosistema Solana): puntuación de riesgo/liquidez, solo biblioteca estándar, sin claves ni red. [Demo en vivo](https://hack-blacksite.github.io/long-tail/) | Python · IA · Solana |
