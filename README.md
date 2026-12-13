@@ -27,7 +27,7 @@ Contacto directo / WhatsApp: **+507 6418-6618**
 [![PayPal](https://img.shields.io/badge/PayPal-Pagar-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/GlobaltrackExpress)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Apoyar-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/josecastillo)
 
-## :shield: Servicios
+## :shield: Laboratorio
 
 **HACK-BLACKSITE** protege empresas en Panamá y la región:
 
