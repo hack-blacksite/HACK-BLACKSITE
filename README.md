@@ -1,4 +1,4 @@
-![HACK-BLACKSITE](HACK-BLACKSITE-llama-rosa-banner-1584x396.png)
+![HACK-BLACKSITE](HACK-BLACKSITE-gafas-doradas-banner-1584x396.png)
 
 # HACK-BLACKSITE
 
