@@ -1,7 +1,5 @@
 ![HACK-BLACKSITE](HACK-BLACKSITE-llama-rosa-banner-1584x396.png)
 
-<img src="HACK-BLACKSITE-banner-animado.gif" alt="HACK-BLACKSITE" width="100%"/>
-
 # HACK-BLACKSITE
 
 **Cybersecurity research and authorized security testing — Panama.**
